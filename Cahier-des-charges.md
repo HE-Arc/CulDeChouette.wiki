@@ -4,7 +4,7 @@
     - Création de table
     - Liste des tables
 - Page de jeu
-    - Implémentation des [règles de base](https://lecoindujeu.com/jeu-de-societe/le-cul-de-chouette/) (chouette, velute, chouette velute, cul de chouette et suite)
+    - Implémentation des [règles de base](https://fr.wikibooks.org/wiki/Bo%C3%AEte_%C3%A0_jeux/Le_cul_de_chouette)(chouette, velute, chouette velute, cul de chouette et suite)
     - Affichage des joueurs 
     - Affichage des dés
 
