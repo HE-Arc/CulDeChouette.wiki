@@ -8,3 +8,11 @@ La base de données est assez simple. Elle comprendra 3 tables : une table Game 
 ### Modèle conceptuel de données 
 ![](https://i.imgur.com/nH9uzS4.png)
 ![](https://i.imgur.com/N4yN2qf.png)
+
+## Maquette
+### Page d'accueil
+![](https://i.imgur.com/Q9OyDTU.png)
+### Page de création
+![](https://i.imgur.com/orZORRZ.png)
+### Page de jeu
+![](https://i.imgur.com/r5SvOBC.png)
