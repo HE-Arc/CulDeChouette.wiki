@@ -6,3 +6,4 @@ La partie se finit lorsqu'un joueur atteint 343 points.
 ## Base de données
 ### Modèle conceptuel de données 
 ![](https://i.imgur.com/nH9uzS4.png)
+![](https://i.imgur.com/UP46SeB.png)
