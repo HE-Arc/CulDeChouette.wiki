@@ -2,3 +2,6 @@
 ## Tables de jeu
 Les tables sont créées par un utilisateur qui en devient son admin (responsable de lancer la partie, peut-être de plus de choses avec des règles avancées). Le rôle d'admin est transmis à un autre joueur si l'admin quitte la table.
 La partie se finit lorsqu'un joueur atteint 343 points.
+
+## Base de données
+### Modèle conceptuel de données 
