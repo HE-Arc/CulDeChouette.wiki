@@ -13,6 +13,6 @@ La base de données est assez simple. Elle comprendra 3 tables : une table Game 
 ### Page d'accueil
 ![](https://i.imgur.com/Q9OyDTU.png)
 ### Page de création
-![](https://i.imgur.com/orZORRZ.png)
+![](https://i.imgur.com/j7WmtKQ.png)
 ### Page de jeu
 ![](https://i.imgur.com/r5SvOBC.png)
