@@ -1,6 +1,36 @@
 # Deploiement Django app with websockets
 
-nginx.conf :
+## Astuces
+
+Supprimer les fichiers de logs uwsgi et nginx dans /var/www/logs/ si vous avez des erreurs 502. Il se peut que le serveur n'ait pas les droits sur les fichiers et plante en essayant d'écrire dessus. Les supprimer permet au serveur de les recréer avec des droits appropriés.
+
+***
+
+Créer un deuxième fichier de settings appellé uniquement sur le serveur. Le nouveau fichier peut ressembler à ça :
+
+```python
+from .settings import *
+
+DEBUG = False
+
+ALLOWED_HOSTS += ["culdechouette.srvz-webapp.he-arc.ch"]   
+
+STATIC_ROOT = '/var/www/static'
+```
+
+
+***
+
+
+Le fichier va donc reprendre tous les réglages de settings.py puis override certaines options spécifiques au serveur. Il faut ensuite set la variable d'environnement DJANGO_SETTINGS_MODULE avec le chemin du nouveau fichier depuis manage.py, sans l'extension de fichier (format de chemin python standard, exemple dans uwsgi.ini).
+
+Cela permet d'avoir une configuration séparée entre l'environnement de développement et le serveur sans effort une fois en place.
+
+
+***
+
+
+## nginx.conf
 
 ```
 # Nginx configuration
@@ -62,7 +92,11 @@ server {
 }
 ```
 
-uwsgi.ini :
+
+***
+
+
+## uwsgi.ini
 
 ```
 [uwsgi]
