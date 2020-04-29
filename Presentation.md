@@ -1,3 +1,3 @@
 # Presentation
 
-![Presentation](./cdc.pdf)
+[Presentation](cdc.pdf)
